@@ -1,0 +1,55 @@
+{
+  "functions": [
+    {
+      "selector": "715018a6",
+      "mut": "nonpayable",
+      "args": ""
+    },
+    {
+      "selector": "8da5cb5b",
+      "mut": "view",
+      "args": ""
+    },
+    {
+      "selector": "9623609d",
+      "mut": "payable",
+      "args": "address,address,bytes"
+    },
+    {
+      "selector": "ad3cb1cc",
+      "mut": "view",
+      "args": ""
+    },
+    {
+      "selector": "f2fde38b",
+      "mut": "nonpayable",
+      "args": "address"
+    }
+  ],
+  "storage": [
+    {
+      "slot": "0000000000000000000000000000000000000000000000000000000000000000",
+      "offset": 0,
+      "type": "address",
+      "reads": [
+        "715018a6",
+        "8da5cb5b",
+        "9623609d",
+        "f2fde38b"
+      ],
+      "writes": [
+        "715018a6",
+        "f2fde38b"
+      ]
+    }
+  ],
+  "constants": {
+    "addresses": [],
+    "words32": [
+      {
+        "word": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+        "tags": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+# progov_impl structure (evmole)
+
+## Functions (11)
+  1282331a  view         args=()
+  260fbfb9  nonpayable   args=()
+  3130f95b  view         args=()
+  55ebc363  nonpayable   args=(uint256)
+  715018a6  nonpayable   args=()
+  79fafc69  view         args=()
+  8da5cb5b  view         args=()
+  9a799e0f  nonpayable   args=(address)
+  aa3ec930  nonpayable   args=(address)
+  c4d66de8  nonpayable   args=(address)
+  f2fde38b  nonpayable   args=(address)
+
+## Storage slots (6)
+  slot=0000000000.. off=0 address  reads=['260fbfb9', '55ebc363', '79fafc69'] writes=['c4d66de8']
+  slot=0000000000.. off=0 address  reads=['260fbfb9', '3130f95b'] writes=['9a799e0f']
+  slot=0000000000.. off=0 address  reads=['1282331a', '55ebc363'] writes=['aa3ec930']
+  slot=9016d09d72.. off=0 address  reads=['715018a6', '8da5cb5b', '9a799e0f', 'aa3ec930', 'f2fde38b'] writes=['715018a6', 'c4d66de8', 'f2fde38b']
+  slot=f0c57e1684.. off=0 uint64  reads=['c4d66de8'] writes=['c4d66de8']
+  slot=f0c57e1684.. off=8 bool  reads=['c4d66de8'] writes=[]
+
+## Embedded addresses
+
+## 32-byte words
+  0xc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d2  []
+  0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0  []

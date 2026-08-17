@@ -1,0 +1,13 @@
+{
+  "ContractName": "SafeL2",
+  "CompilerVersion": "v0.7.6+commit.7338295f",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "istanbul",
+  "LicenseType": "GNU LGPLv3",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "SwarmSource": "",
+  "address": "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762"
+}

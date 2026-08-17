@@ -1,0 +1,162 @@
+{
+  "CDaoToken_target": [
+    "0xa9d33E9203E7d4B9EA8f37Eca73CFe810C5d7cD0",
+    "6985191d6cf3278360626e5182eed4ce81494fce32247ada6bcb7a09887d9645",
+    4258
+  ],
+  "ProToken": [
+    "0x8d65744527f55d0b2338350912d5c99a81ddf0e2",
+    "0d6d2a0e313361ae0b74ac249451cda28b761e541032f9c6e2e2c96eecffbbdf",
+    5364
+  ],
+  "pair1_CDAO_Pro": [
+    "0x86ac451a0c0bcac5b74116ae90832e89e9c630df",
+    "60e4bcb14447615ab7c14fda2c2d70ca4191570e8841c75618e627c8f72662f8",
+    14981
+  ],
+  "pair2_USDT_Pro": [
+    "0x63844bd4bfad910b1643713302a1cc1ed20d50c3",
+    "60e4bcb14447615ab7c14fda2c2d70ca4191570e8841c75618e627c8f72662f8",
+    14981
+  ],
+  "PancakeFactory": [
+    "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+    "9e8d17faaee69b053be6ac65b2b2c317741d770cb5fbdd9512536d17e9e076ca",
+    19084
+  ],
+  "PancakeRouter": [
+    "0x10ed43c718714eb63d5aa57b78b54704e256024e",
+    "69aef35de7236f9ae83edadff736f01ea40edd8919b2e73d87dea5d3255b8c3e",
+    21936
+  ],
+  "USDT": [
+    "0x55d398326f99059ff775485246999027b3197955",
+    "97a48aa4c129657440dafdacd4c836389734d28cc4a0ca7403e68da660a74a59",
+    4413
+  ],
+  "gov_proxy": [
+    "0xc2d8595fe8d904a8665059d68a6fa2467df09a13",
+    "e396d3ab386b2eccc80e8ca05a464f08cd4a9af3de11506990147f3a6447a25c",
+    761
+  ],
+  "RBSControl_impl": [
+    "0xD50Eda29d59B207d6FbA31b4CFC1eFC76276e888",
+    "7f907ee8e24c103a8fd95163129ea6fc15f34e54e237e51ec3b8567893461740",
+    7447
+  ],
+  "treasury_proxy": [
+    "0xf9074b5c035c961443373f78a6344e5adc61d314",
+    "755470a6e6a1b257de085e430efa636db6910de049ceb1aa6faf5b65bd40aa1e",
+    761
+  ],
+  "CryptoTreasury_impl": [
+    "0xE6fa68BA6c32F2C18C52380277B563C89847B901",
+    "70f2177a7ec47ef2a648e0ce3e2a16063e33f9322946c4652fc7375d4f3ef956",
+    9812
+  ],
+  "progov_proxy": [
+    "0x96079ef9b7630a55608a3d4b90733ac56434a5ff",
+    "1e3ec7eb23a7c1ddfd5cf9c2e0c2b8a18113b82bf7224d2737c4f926ceb35540",
+    761
+  ],
+  "progov_impl_UNV": [
+    "0xFdbf6F706e3f01a5152c1C0D2Be337E03DD36229",
+    "7fd187468bc606b67933bce2cbaf831d7457e366f1d6d41cbd6f34f280c5b450",
+    1686
+  ],
+  "bondCalculator_UNV": [
+    "0xeeb3cab4496deea75dbc005b9eb675e03cda5584",
+    "ecf3d49401570e585a32f00eb63997524c12841a09e15eefb0251e36680cecdf",
+    3694
+  ],
+  "reserveDepositor_impl_UNV": [
+    "0x03a05f1b78c075fd506d2ec38b5020cf571d5ace",
+    "45dd928809d97aac37368af93dcbc95e9d6a45f62656820afbf6591a28ce6e9a",
+    8069
+  ],
+  "liquidityDepositor_impl_UNV": [
+    "0xa394dcc7433809b313948616a768591324318364",
+    "4f401e274ac54e63fd69f9100c320e3e43c808a4c99b9d57a191bb285e2a5798",
+    15090
+  ],
+  "manager_impl_UNV": [
+    "0x62e52600d544deb350cf5564e6f1abb67213bec3",
+    "7cb68cb79da479d89ce4aedfd91bf2c05da8ec014e6846bde4fdcbfcfab58f13",
+    3342
+  ],
+  "feeReceiver_impl_UNV": [
+    "0x171053da360c7f23508194397dc17de9995680e6",
+    "dd6213d78c06db3ae873afb637881c95399c2026191dfe5b982d34d5c928d7d7",
+    4316
+  ],
+  "Safe_proxy": [
+    "0x912008f7f56650bfcba8102cdcd8abd889769997",
+    "d7d408ebcd99b2b70be43e20253d6d92a8ea8fab29bd3be7f55b10032331fb4c",
+    171
+  ],
+  "SafeL2_singleton": [
+    "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762",
+    "b1f926978a0f44a2c0ec8fe822418ae969bd8c3f18d61e5103100339894f81ff",
+    24421
+  ],
+  "PA_gov": [
+    "0xd290bd0810f075e0b6128e9d3a08948dfc985b66",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_treasury": [
+    "0x98b3534f128a131FB5D1C48749f8c93fd65553c4",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_progov": [
+    "0xB2DEaf81C1825e2C8D626Ae96197CCb26D9EDa85",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_feeRecv": [
+    "0x5082Bb700F5dC87cb499c7BBAcBC9b82A2E42055",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_resDep1": [
+    "0xDc1B256D63E112C6D3871d19B18A8d014438a4Ff",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_resDep2": [
+    "0x59300AE258fFDfaFFd2B47A9E698e45383043556",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_resDep3": [
+    "0x18eC82D9e636aFCef1E6A003e599266960dD4e22",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_liqDep1": [
+    "0xf4E805f5a18c23fF9fdaD0051C042229c6c965AE",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_liqDep2": [
+    "0xaF3A830131Ebc5381fC3928032A0f35BFd3B3EF2",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_liqDep3": [
+    "0xbbB1c212Bc9bFC7Eef96e4f1d40f2Bf517318B75",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_liqDep4": [
+    "0xDd8CC5fe25c6bfB9F6561811Af32137Db8675998",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ],
+  "PA_rewardMgr": [
+    "0xCC0D5C1e55920CEaBA785Eb764aA88bbEe09c125",
+    "d6d2b1d0fb54a89e1d9cdacfb1a23ea4ad38284c794c5f50d19d34395e818a85",
+    879
+  ]
+}

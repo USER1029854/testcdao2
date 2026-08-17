@@ -1,0 +1,70 @@
+{
+  "functions": [
+    {
+      "selector": "32da80a3",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "4249719f",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "490084ef",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "68637549",
+      "mut": "view",
+      "args": "address"
+    }
+  ],
+  "storage": [],
+  "constants": {
+    "addresses": [],
+    "words32": [
+      {
+        "word": "0x0000000000000000000000008d65744527f55d0b2338350912d5c99a81ddf0e2",
+        "tags": []
+      },
+      {
+        "word": "0x536166654d6174683a207375627472616374696f6e206f766572666c6f770000",
+        "tags": [
+          "ascii='SafeMath: subtraction overflow'"
+        ]
+      },
+      {
+        "word": "0x536166654d6174683a206164646974696f6e206f766572666c6f770000000000",
+        "tags": [
+          "ascii='SafeMath: addition overflow'"
+        ]
+      },
+      {
+        "word": "0x536166654d6174683a206d756c7469706c69636174696f6e206f766572666c6f",
+        "tags": [
+          "ascii='SafeMath: multiplication overflo'"
+        ]
+      },
+      {
+        "word": "0x4669786564506f696e743a3a6672616374696f6e3a206f766572666c6f770000",
+        "tags": [
+          "ascii='FixedPoint::fraction: overflow'"
+        ]
+      },
+      {
+        "word": "0x4669786564506f696e743a3a6672616374696f6e3a206469766973696f6e2062",
+        "tags": [
+          "ascii='FixedPoint::fraction: division b'"
+        ]
+      },
+      {
+        "word": "0x46756c6c4d6174683a2046554c4c4449565f4f564552464c4f57000000000000",
+        "tags": [
+          "ascii='FullMath: FULLDIV_OVERFLOW'"
+        ]
+      }
+    ]
+  }
+}
