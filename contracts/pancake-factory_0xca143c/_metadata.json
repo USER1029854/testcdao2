@@ -1,0 +1,13 @@
+{
+  "ContractName": "PancakeFactory",
+  "CompilerVersion": "v0.5.16+commit.9c3226ce",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "MIT",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "000000000000000000000000412febf6be0ca21209cab443143f01c7131c10f8",
+  "SwarmSource": "bzzr://f76c3b8a4bccf872a2f2c0f7d990b026f08e040438236ffabbb95cb063b976f5",
+  "address": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73"
+}

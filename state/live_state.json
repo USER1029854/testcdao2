@@ -1,0 +1,84 @@
+{
+  "chain": "BSC (56)",
+  "block": 116448361,
+  "timestamp": 1786962502,
+  "CDaoToken": {
+    "owner": "0xb9a393eea994f8c876e4d8d3cdbc6c8c72221ea5",
+    "governance": "0xc2d8595fe8d904a8665059d68a6fa2467df09a13",
+    "targetPool": "0x86ac451a0c0bcac5b74116ae90832e89e9c630df",
+    "transferStatus": false,
+    "sellRatio_bps": 2800,
+    "targetRatio_bps": 200,
+    "cooldown_s": 3600,
+    "lastBalanceTime": 0,
+    "totalSupply": 180000000000000000,
+    "mintable": "NO (mint only in constructor; supply fixed 180,000,000)",
+    "whitelist_owner": true,
+    "whitelist_governance": true
+  },
+  "ProToken": {
+    "owner": "0x000000000000000000000000000000000000dead (renounced=dead)",
+    "governance": "0x96079ef9b7630a55608a3d4b90733ac56434a5ff",
+    "treasury_minter": "0xf9074b5c035c961443373f78a6344e5adc61d314",
+    "feeReceiver": "0x543302e9d9411e563ad8266ceef2a85b66050832",
+    "targetPool": "0x63844bd4bfad910b1643713302a1cc1ed20d50c3",
+    "transferStatus": true,
+    "sellRatio_bps": 250,
+    "targetRatio_bps": 500,
+    "totalSupply": 10807582543370834,
+    "mintable": "YES by treasury only"
+  },
+  "RBS_governance": {
+    "proxy": "0xc2d8595fe8d904a8665059d68a6fa2467df09a13",
+    "impl": "0xD50Eda29d59B207d6FbA31b4CFC1eFC76276e888",
+    "proxyAdmin": "0xD290BD0810F075E0b6128e9d3A08948DFC985B66",
+    "owner": "0xe561346babe61050f04b6756c303c1c9777e4a59",
+    "swapRouter": "0x10ed43c718714eb63d5aa57b78b54704e256024e",
+    "pair": "0x63844bd4bfad910b1643713302a1cc1ed20d50c3",
+    "treasury": "0xf9074b5c035c961443373f78a6344e5adc61d314",
+    "usd": "0x55d398326f99059ff775485246999027b3197955",
+    "holds_CDAO": 59163212.85305655,
+    "holds_USDT": 4211715.0975893885,
+    "holds_Pro": 325671.422125001
+  },
+  "Treasury": {
+    "proxy": "0xf9074b5c035c961443373f78a6344e5adc61d314",
+    "impl": "0xE6fa68BA6c32F2C18C52380277B563C89847B901",
+    "proxyAdmin": "0x98b3534f128a131FB5D1C48749f8c93fd65553c4",
+    "owner": "0x912008f7f56650bfcba8102cdcd8abd889769997",
+    "rbs": "0xc2d8595fe8d904a8665059d68a6fa2467df09a13",
+    "proToken": "0x8d65744527f55d0b2338350912d5c99a81ddf0e2",
+    "usd": "0x55d398326f99059ff775485246999027b3197955",
+    "totalReserves": 11671557738287295,
+    "proSupplied": 10807582543370834,
+    "excessReserves": 863975194916461,
+    "holds_USDT": 2200400.00001
+  },
+  "ProGovernance": {
+    "proxy": "0x96079ef9b7630a55608a3d4b90733ac56434a5ff",
+    "impl": "0xFdbf6F706e3f01a5152c1C0D2Be337E03DD36229",
+    "proxyAdmin": "0xB2DEaf81C1825e2C8D626Ae96197CCb26D9EDa85",
+    "owner_slot": "0x7d38AB50190106e77F382F360268Ea2Ac233C623",
+    "operator_slot1": "0x7d38AB50190106e77F382F360268Ea2Ac233C623",
+    "slot2": "0x7d38AB50190106e77F382F360268Ea2Ac233C623"
+  },
+  "pools": {
+    "pair1_CDAO_Pro": {
+      "addr": "0x86ac451a0c0bcac5b74116ae90832e89e9c630df",
+      "CDAO": 1517396.702830152,
+      "Pro": 98118.890776167
+    },
+    "pair2_USDT_Pro": {
+      "addr": "0x63844bd4bfad910b1643713302a1cc1ed20d50c3",
+      "USDT": 44696460.611186005,
+      "Pro": 742732.780815891
+    }
+  },
+  "olympus_owners": {
+    "bond_staking_config_owner_EOA": "0x8533e14caea7c622a1dc69b9eb5f0e47b79ce6a7",
+    "rbs_owner_EOA": "0xe561346babe61050f04b6756c303c1c9777e4a59",
+    "treasury_owner_Safe": "0x912008f7f56650bfcba8102cdcd8abd889769997 (19/32)",
+    "cdao_owner_EOA": "0xb9a393eea994f8c876e4d8d3cdbc6c8c72221ea5",
+    "progov_operator_EOA": "0x7d38AB50190106e77F382F360268Ea2Ac233C623"
+  }
+}

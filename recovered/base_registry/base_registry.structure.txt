@@ -1,0 +1,38 @@
+# base referral/bind registry (impl 0x553CD3) — structure (evmole)
+
+## Functions
+  1959a002  view        (address)
+  1c1b8772  nonpayable  (address)
+  21c36986  nonpayable  ()
+  2f444709  view        (address)
+  2fef5e5d  nonpayable  (uint256)
+  3d9b4c6a  view        (address)
+  4a9fefc7  view        (address)
+  551a1328  view        (address)
+  55ec13e7  view        (address)
+  57ee6eda  nonpayable  (address,address[])
+  5c40f6f4  nonpayable  (bool)
+  715018a6  nonpayable  ()
+  7ac07dcc  view        (address)
+  7b42db0f  nonpayable  (address)
+  8129fc1c  nonpayable  ()
+  81bac14f  nonpayable  (address)
+  8b1b925f  view        (address)
+  8da5cb5b  view        ()
+  9e0b54ee  view        ()
+  a0cb8ea3  view        ()
+  b8bdcba2  view        ()
+  beb92f55  nonpayable  (address)
+  f044f4f8  view        (address)
+  f2fde38b  nonpayable  (address)
+  f4b35538  view        (address)
+  fe0f5b69  view        (address)
+
+## Embedded addresses
+
+## Non-standard 32B words
+  0x134e488c9ec34adcb877a470e73f71dd0073b0ec5910a13a4da0b02d0aec3c7b
+  0xc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d2
+  0x53d43647b4e7165b1dd70c590a9244d650c4d257cbb62b799357578e780579ad
+  0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0
+  0x9cf56b2eda110de145fda7e29ddbd587b28af9c9de630157fbff9e885437d1fa

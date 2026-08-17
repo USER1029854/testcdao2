@@ -1,0 +1,274 @@
+{
+  "00640c2e": [
+    "nextEpochBlock()"
+  ],
+  "016a4284": [
+    "principle()"
+  ],
+  "01ffc9a7": [
+    "supportsInterface(bytes4)",
+    "pizza_mandate_apology(uint256)"
+  ],
+  "0c56ae3b": [
+    "stakingPool()"
+  ],
+  "1282331a": [],
+  "13e7c9d8": [
+    "operators(address)"
+  ],
+  "1459457a": [
+    "initialize(address,address,address,address,address)"
+  ],
+  "15079925": [
+    "sOHM()"
+  ],
+  "1a3d0068": [
+    "setAdjustment(bool,uint256,uint256,uint256)"
+  ],
+  "1c32af43": [],
+  "1e321a0f": [
+    "setBondTerms(uint8,uint256)"
+  ],
+  "1e9a6950": [
+    "redeem(address,uint256)"
+  ],
+  "248a9ca3": [
+    "getRoleAdmin(bytes32)"
+  ],
+  "260fbfb9": [],
+  "2bf6e0a5": [
+    "setContract(address,address)"
+  ],
+  "2e340599": [
+    "info(uint256)"
+  ],
+  "2f2ff15d": [
+    "grantRole(bytes32,address)"
+  ],
+  "2f3f470a": [
+    "useHelper()"
+  ],
+  "3130f95b": [],
+  "32da80a3": [
+    "markdown(address)"
+  ],
+  "36568abe": [
+    "renounceRole(bytes32,address)"
+  ],
+  "36d33f44": [
+    "nextRewardFor(address)"
+  ],
+  "3796c67e": [
+    "pendingPayoutFor(address,uint256)"
+  ],
+  "4162169f": [
+    "dao()"
+  ],
+  "419d58d8": [],
+  "4249719f": [
+    "valuation(address,uint256)"
+  ],
+  "42cde4e8": [
+    "threshold()"
+  ],
+  "4458a14c": [
+    "redeem(address,uint256,bool)"
+  ],
+  "451ee4a1": [
+    "adjustment()"
+  ],
+  "490084ef": [
+    "getKValue(address)"
+  ],
+  "4b21aaae": [
+    "getBondPrice(uint256)"
+  ],
+  "5001f3b5": [
+    "base()"
+  ],
+  "55ebc363": [
+    "updateFeeRatio(uint256)"
+  ],
+  "57d775f8": [
+    "epochLength()"
+  ],
+  "584b62a1": [
+    "stakes(address,uint256)"
+  ],
+  "5db5790e": [],
+  "5db854b0": [
+    "setAdjustment(uint256,bool,uint256,uint256)"
+  ],
+  "5fcca022": [],
+  "615dbebb": [
+    "setContract(address,address,address,address)"
+  ],
+  "61d027b3": [
+    "treasury()"
+  ],
+  "68637549": [
+    "getTotalValue(address)"
+  ],
+  "69d83ed1": [
+    "addReceiver(address)"
+  ],
+  "6e5bf8e7": [],
+  "6e979c6a": [
+    "percentVestedFor(address,uint256)"
+  ],
+  "715018a6": [
+    "renounceOwnership()"
+  ],
+  "71535008": [
+    "initializeBondTerms(uint256,uint256,uint256,uint256,uint256,uint256,uint256)"
+  ],
+  "759076e5": [
+    "currentDebt()"
+  ],
+  "75b238fc": [
+    "ADMIN_ROLE()"
+  ],
+  "77b81895": [
+    "stakingHelper()"
+  ],
+  "7927ebf8": [
+    "payoutFor(uint256)"
+  ],
+  "79b07b38": [],
+  "79fafc69": [],
+  "815e1ac2": [],
+  "844b5c7c": [
+    "bondPriceInUSD()"
+  ],
+  "87b00ae9": [],
+  "87d66e58": [],
+  "8ad59c70": [
+    "bondInfo(address,uint256)"
+  ],
+  "8da5cb5b": [
+    "owner()",
+    "ideal_warn_timed(uint256,uint128)"
+  ],
+  "8dbdbe6d": [
+    "deposit(uint256,uint256,address)"
+  ],
+  "904b3ece": [
+    "standardizedDebtRatio()"
+  ],
+  "91d14854": [
+    "hasRole(bytes32,address)"
+  ],
+  "960bfe04": [
+    "setThreshold(uint256)"
+  ],
+  "9623609d": [
+    "upgradeAndCall(address,address,bytes)"
+  ],
+  "98fabd3a": [
+    "DAO()"
+  ],
+  "9a799e0f": [],
+  "9c889ffd": [
+    "bondCount(address)"
+  ],
+  "9cb9da41": [],
+  "9cd396cd": [],
+  "a217fddf": [
+    "DEFAULT_ADMIN_ROLE()"
+  ],
+  "a6c41fec": [
+    "OHM()"
+  ],
+  "aa3ec930": [],
+  "aaaa02a6": [],
+  "ad3cb1cc": [
+    "UPGRADE_INTERFACE_VERSION()"
+  ],
+  "af056847": [
+    "removeReceiver(uint256)"
+  ],
+  "b50fafb7": [],
+  "bc3b2b12": [
+    "adjustments(uint256)"
+  ],
+  "be641077": [],
+  "bfd772fc": [
+    "receivers(uint256)"
+  ],
+  "c0c53b8b": [
+    "initialize(address,address,address)"
+  ],
+  "c1c0e9c4": [
+    "exec()"
+  ],
+  "c31c9c07": [
+    "swapRouter()"
+  ],
+  "c4d66de8": [
+    "initialize(address)"
+  ],
+  "c5332b7c": [
+    "bondCalculator()"
+  ],
+  "c9fa8b2a": [
+    "nextRewardAt(uint256)"
+  ],
+  "cea55f57": [
+    "debtRatio()"
+  ],
+  "d46b3e96": [],
+  "d5025625": [
+    "terms()"
+  ],
+  "d547741f": [
+    "revokeRole(bytes32,address)"
+  ],
+  "d63a6ccd": [
+    "usd()"
+  ],
+  "d7969060": [
+    "isLiquidityBond()"
+  ],
+  "d7c41c79": [
+    "initialize(address,address,address,address,uint256,uint256)"
+  ],
+  "d7ccfb0b": [
+    "bondPrice()"
+  ],
+  "e0176de8": [
+    "maxPayout()"
+  ],
+  "e2cdbeae": [],
+  "e392a262": [
+    "debtDecay()"
+  ],
+  "e4fc6b6d": [
+    "distribute()"
+  ],
+  "ea0ddabe": [],
+  "eb990c59": [
+    "initialize(address,address,uint256,uint256)"
+  ],
+  "f2fde38b": [
+    "transferOwnership(address)",
+    "_SIMONdotBLACK_(int8[],uint256,address,bytes8,int96)"
+  ],
+  "f5c2ab5b": [
+    "lastDecay()"
+  ],
+  "f7982243": [
+    "addRecipient(address,uint256)"
+  ],
+  "fad3cc4b": [
+    "deposit(uint256,uint256,uint256,address)"
+  ],
+  "fc0c546a": [
+    "token()"
+  ],
+  "fc7b9c18": [
+    "totalDebt()"
+  ],
+  "fe3fbbad": [
+    "removeRecipient(uint256,address)"
+  ]
+}

@@ -1,0 +1,20 @@
+# bondCalculator structure (evmole)
+
+## Functions (4)
+  32da80a3  view         args=(address)
+  4249719f  view         args=(address)
+  490084ef  view         args=(address)
+  68637549  view         args=(address)
+
+## Storage slots (0)
+
+## Embedded addresses
+
+## 32-byte words
+  0x0000000000000000000000008d65744527f55d0b2338350912d5c99a81ddf0e2  []
+  0x536166654d6174683a207375627472616374696f6e206f766572666c6f770000  ["ascii='SafeMath: subtraction overflow'"]
+  0x536166654d6174683a206164646974696f6e206f766572666c6f770000000000  ["ascii='SafeMath: addition overflow'"]
+  0x536166654d6174683a206d756c7469706c69636174696f6e206f766572666c6f  ["ascii='SafeMath: multiplication overflo'"]
+  0x4669786564506f696e743a3a6672616374696f6e3a206f766572666c6f770000  ["ascii='FixedPoint::fraction: overflow'"]
+  0x4669786564506f696e743a3a6672616374696f6e3a206469766973696f6e2062  ["ascii='FixedPoint::fraction: division b'"]
+  0x46756c6c4d6174683a2046554c4c4449565f4f564552464c4f57000000000000  ["ascii='FullMath: FULLDIV_OVERFLOW'"]

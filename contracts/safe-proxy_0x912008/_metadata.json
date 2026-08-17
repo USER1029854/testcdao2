@@ -1,0 +1,13 @@
+{
+  "ContractName": "SafeProxy",
+  "CompilerVersion": "v0.7.6+commit.7338295f",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "",
+  "Proxy": "1",
+  "Implementation": "0x29fcb43b46531bca003ddc8fcb67ffe91900c762",
+  "ConstructorArguments": "",
+  "SwarmSource": "",
+  "address": "0x912008f7f56650bfcba8102cdcd8abd889769997"
+}

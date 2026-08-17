@@ -1,0 +1,13 @@
+{
+  "ContractName": "CryptoTreasury",
+  "CompilerVersion": "v0.8.30+commit.73712a01",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "cancun",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "SwarmSource": "",
+  "address": "0xE6fa68BA6c32F2C18C52380277B563C89847B901"
+}

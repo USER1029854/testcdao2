@@ -1,0 +1,313 @@
+{
+  "functions": [
+    {
+      "selector": "1959a002",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "1c1b8772",
+      "mut": "nonpayable",
+      "args": "address"
+    },
+    {
+      "selector": "21c36986",
+      "mut": "nonpayable",
+      "args": ""
+    },
+    {
+      "selector": "2f444709",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "2fef5e5d",
+      "mut": "nonpayable",
+      "args": "uint256"
+    },
+    {
+      "selector": "3d9b4c6a",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "4a9fefc7",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "551a1328",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "55ec13e7",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "57ee6eda",
+      "mut": "nonpayable",
+      "args": "address,address[]"
+    },
+    {
+      "selector": "5c40f6f4",
+      "mut": "nonpayable",
+      "args": "bool"
+    },
+    {
+      "selector": "715018a6",
+      "mut": "nonpayable",
+      "args": ""
+    },
+    {
+      "selector": "7ac07dcc",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "7b42db0f",
+      "mut": "nonpayable",
+      "args": "address"
+    },
+    {
+      "selector": "8129fc1c",
+      "mut": "nonpayable",
+      "args": ""
+    },
+    {
+      "selector": "81bac14f",
+      "mut": "nonpayable",
+      "args": "address"
+    },
+    {
+      "selector": "8b1b925f",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "8da5cb5b",
+      "mut": "view",
+      "args": ""
+    },
+    {
+      "selector": "9e0b54ee",
+      "mut": "view",
+      "args": ""
+    },
+    {
+      "selector": "a0cb8ea3",
+      "mut": "view",
+      "args": ""
+    },
+    {
+      "selector": "b8bdcba2",
+      "mut": "view",
+      "args": ""
+    },
+    {
+      "selector": "beb92f55",
+      "mut": "nonpayable",
+      "args": "address"
+    },
+    {
+      "selector": "f044f4f8",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "f2fde38b",
+      "mut": "nonpayable",
+      "args": "address"
+    },
+    {
+      "selector": "f4b35538",
+      "mut": "view",
+      "args": "address"
+    },
+    {
+      "selector": "fe0f5b69",
+      "mut": "view",
+      "args": "address"
+    }
+  ],
+  "storage": [
+    {
+      "slot": "0000000000000000000000000000000000000000000000000000000000000000",
+      "offset": 0,
+      "type": "mapping(address => bool)",
+      "reads": [
+        "1c1b8772",
+        "7ac07dcc",
+        "beb92f55"
+      ],
+      "writes": [
+        "beb92f55"
+      ]
+    },
+    {
+      "slot": "0000000000000000000000000000000000000000000000000000000000000001",
+      "offset": 0,
+      "type": "mapping(address => address)",
+      "reads": [
+        "1959a002",
+        "1c1b8772",
+        "21c36986",
+        "3d9b4c6a",
+        "4a9fefc7",
+        "551a1328",
+        "55ec13e7",
+        "57ee6eda",
+        "7b42db0f",
+        "81bac14f",
+        "f4b35538"
+      ],
+      "writes": [
+        "1c1b8772",
+        "57ee6eda",
+        "7b42db0f",
+        "81bac14f"
+      ]
+    },
+    {
+      "slot": "0000000000000000000000000000000000000000000000000000000000000002",
+      "offset": 0,
+      "type": "mapping(address => bool)",
+      "reads": [
+        "1c1b8772",
+        "8b1b925f"
+      ],
+      "writes": [
+        "1c1b8772"
+      ]
+    },
+    {
+      "slot": "0000000000000000000000000000000000000000000000000000000000000003",
+      "offset": 0,
+      "type": "address",
+      "reads": [
+        "57ee6eda",
+        "7b42db0f",
+        "81bac14f",
+        "a0cb8ea3",
+        "b8bdcba2"
+      ],
+      "writes": [
+        "57ee6eda"
+      ]
+    },
+    {
+      "slot": "0000000000000000000000000000000000000000000000000000000000000003",
+      "offset": 20,
+      "type": "bool",
+      "reads": [
+        "7b42db0f",
+        "b8bdcba2"
+      ],
+      "writes": [
+        "5c40f6f4"
+      ]
+    },
+    {
+      "slot": "0000000000000000000000000000000000000000000000000000000000000004",
+      "offset": 0,
+      "type": "mapping(address => address)",
+      "reads": [
+        "7b42db0f",
+        "fe0f5b69"
+      ],
+      "writes": [
+        "7b42db0f"
+      ]
+    },
+    {
+      "slot": "0000000000000000000000000000000000000000000000000000000000000005",
+      "offset": 0,
+      "type": "mapping(address => uint256)",
+      "reads": [
+        "2f444709",
+        "f044f4f8"
+      ],
+      "writes": [
+        "7b42db0f",
+        "81bac14f"
+      ]
+    },
+    {
+      "slot": "0000000000000000000000000000000000000000000000000000000000000006",
+      "offset": 0,
+      "type": "uint256",
+      "reads": [
+        "9e0b54ee",
+        "f044f4f8"
+      ],
+      "writes": [
+        "2fef5e5d"
+      ]
+    },
+    {
+      "slot": "9016d09d72d40fdae2fd8ceac6b6234c7706214fd39c1cd1e609a0528c199300",
+      "offset": 0,
+      "type": "address",
+      "reads": [
+        "2fef5e5d",
+        "57ee6eda",
+        "5c40f6f4",
+        "715018a6",
+        "8da5cb5b",
+        "beb92f55",
+        "f2fde38b"
+      ],
+      "writes": [
+        "715018a6",
+        "8129fc1c",
+        "f2fde38b"
+      ]
+    },
+    {
+      "slot": "f0c57e16840df040f15088dc2f81fe391c3923bec73e23a9662efc9c229c6a00",
+      "offset": 0,
+      "type": "uint64",
+      "reads": [
+        "8129fc1c"
+      ],
+      "writes": [
+        "8129fc1c"
+      ]
+    },
+    {
+      "slot": "f0c57e16840df040f15088dc2f81fe391c3923bec73e23a9662efc9c229c6a00",
+      "offset": 8,
+      "type": "bool",
+      "reads": [
+        "8129fc1c"
+      ],
+      "writes": []
+    }
+  ],
+  "constants": {
+    "addresses": [],
+    "words32": [
+      {
+        "word": "0x134e488c9ec34adcb877a470e73f71dd0073b0ec5910a13a4da0b02d0aec3c7b",
+        "tags": []
+      },
+      {
+        "word": "0xc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d2",
+        "tags": []
+      },
+      {
+        "word": "0x53d43647b4e7165b1dd70c590a9244d650c4d257cbb62b799357578e780579ad",
+        "tags": []
+      },
+      {
+        "word": "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+        "tags": []
+      },
+      {
+        "word": "0x9cf56b2eda110de145fda7e29ddbd587b28af9c9de630157fbff9e885437d1fa",
+        "tags": []
+      }
+    ]
+  }
+}

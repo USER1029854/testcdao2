@@ -1,0 +1,13 @@
+{
+  "ContractName": "PancakePair",
+  "CompilerVersion": "v0.5.16+commit.9c3226ce",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "MIT",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "SwarmSource": "bzzr://4c647542259e471353892c1bc85f3bd97626f8162e3134e910684c65f3f4f2ca",
+  "address": "0x63844bd4bfad910b1643713302a1cc1ed20d50c3"
+}

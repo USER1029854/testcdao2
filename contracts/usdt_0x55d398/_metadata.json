@@ -1,0 +1,13 @@
+{
+  "ContractName": "BEP20USDT",
+  "CompilerVersion": "v0.5.16+commit.9c3226ce",
+  "OptimizationUsed": "1",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "Apache-2.0",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "SwarmSource": "bzzr://cbbd570ae478f6b7abf9c9a5c8c6884cf3f64dded74f7ec3e9b6d0b41122eaff",
+  "address": "0x55d398326f99059ff775485246999027b3197955"
+}

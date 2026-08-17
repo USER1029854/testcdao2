@@ -1,0 +1,108 @@
+# liquidityDepositor_impl structure (evmole)
+
+## Functions (50)
+  016a4284  view         args=()
+  0c56ae3b  view         args=()
+  13e7c9d8  view         args=(address)
+  1459457a  nonpayable   args=(address,address,address,address,address)
+  15079925  view         args=()
+  1a3d0068  nonpayable   args=(bool,uint256,uint256,uint256)
+  1c32af43  view         args=(address,uint256)
+  1e321a0f  nonpayable   args=(uint256,uint256)
+  2f3f470a  view         args=()
+  3796c67e  view         args=(address,uint256)
+  419d58d8  view         args=(address)
+  4458a14c  nonpayable   args=(address,uint256,bool)
+  451ee4a1  view         args=()
+  4b21aaae  view         args=()
+  5001f3b5  view         args=()
+  584b62a1  view         args=(address,uint256)
+  615dbebb  nonpayable   args=(address,address,address,address)
+  61d027b3  view         args=()
+  6e5bf8e7  view         args=(uint256)
+  6e979c6a  view         args=(address,uint256)
+  715018a6  nonpayable   args=()
+  71535008  nonpayable   args=(uint256,uint256,uint256,uint256,uint256,uint256)
+  759076e5  view         args=()
+  77b81895  view         args=()
+  7927ebf8  view         args=(uint256)
+  844b5c7c  view         args=()
+  8ad59c70  view         args=(address,uint256)
+  8da5cb5b  view         args=()
+  8dbdbe6d  nonpayable   args=(uint256,uint256,address)
+  904b3ece  view         args=()
+  98fabd3a  view         args=()
+  9c889ffd  view         args=(address)
+  9cb9da41  view         args=(address,uint256,uint8,uint256)
+  a6c41fec  view         args=()
+  aaaa02a6  view         args=()
+  b50fafb7  nonpayable   args=(uint256)
+  be641077  view         args=(address,uint256)
+  c5332b7c  view         args=()
+  cea55f57  view         args=()
+  d46b3e96  nonpayable   args=(address,bool)
+  d5025625  view         args=()
+  d7969060  view         args=()
+  d7ccfb0b  view         args=()
+  e0176de8  view         args=()
+  e2cdbeae  view         args=(uint256)
+  e392a262  view         args=()
+  f2fde38b  nonpayable   args=(address)
+  f5c2ab5b  view         args=()
+  fad3cc4b  nonpayable   args=(uint256,uint256,uint256,address)
+  fc7b9c18  view         args=()
+
+## Storage slots (34)
+  slot=0000000000.. off=0 uint168  reads=['1c32af43', '4b21aaae', '6e5bf8e7', '71535008', '7927ebf8', '844b5c7c', '8dbdbe6d', '904b3ece', '9cb9da41', 'a6c41fec', 'cea55f57', 'd7ccfb0b', 'e0176de8', 'e2cdbeae', 'fad3cc4b'] writes=['1459457a']
+  slot=0000000000.. off=1 address  reads=['1c32af43', '4b21aaae', '6e5bf8e7', '7927ebf8', '844b5c7c', '8dbdbe6d', '904b3ece', '9cb9da41', 'a6c41fec', 'cea55f57', 'd7ccfb0b', 'e0176de8', 'e2cdbeae', 'fad3cc4b'] writes=[]
+  slot=0000000000.. off=0 address  reads=['15079925', '1c32af43', '4458a14c', '9cb9da41', 'be641077'] writes=['1459457a']
+  slot=0000000000.. off=0 address  reads=['016a4284', '6e5bf8e7', '844b5c7c', '904b3ece', 'e2cdbeae'] writes=['1459457a']
+  slot=0000000000.. off=0 address  reads=['61d027b3'] writes=['1459457a']
+  slot=0000000000.. off=0 address  reads=['1c32af43', '615dbebb', '6e5bf8e7', '844b5c7c', '8dbdbe6d', '904b3ece', '98fabd3a', 'd7969060', 'e2cdbeae', 'fad3cc4b'] writes=['615dbebb']
+  slot=0000000000.. off=20 bool  reads=['1c32af43', '6e5bf8e7', '844b5c7c', '8dbdbe6d', '904b3ece', 'd7969060', 'e2cdbeae', 'fad3cc4b'] writes=[]
+  slot=0000000000.. off=0 address  reads=['6e5bf8e7', '844b5c7c', '904b3ece', 'c5332b7c', 'e2cdbeae'] writes=['615dbebb']
+  slot=0000000000.. off=0 address  reads=['0c56ae3b', '4458a14c', '9cb9da41'] writes=['615dbebb']
+  slot=0000000000.. off=0 address  reads=['2f3f470a', '77b81895'] writes=[]
+  slot=0000000000.. off=20 bool  reads=['2f3f470a'] writes=[]
+  slot=0000000000.. off=0 address  reads=['9cb9da41', 'aaaa02a6'] writes=['615dbebb']
+  slot=0000000000.. off=0 address  reads=['5001f3b5', '8dbdbe6d', 'fad3cc4b'] writes=['1459457a']
+  slot=0000000000.. off=0 uint256  reads=['1a3d0068', '1c32af43', '71535008', '7927ebf8', '844b5c7c', '8dbdbe6d', 'd5025625', 'd7ccfb0b', 'fad3cc4b'] writes=['1a3d0068', '71535008']
+  slot=0000000000.. off=0 bool  reads=['4b21aaae', '6e5bf8e7', '759076e5', '7927ebf8', '844b5c7c', '8dbdbe6d', '904b3ece', 'cea55f57', 'd5025625', 'd7ccfb0b', 'e2cdbeae', 'e392a262', 'fad3cc4b'] writes=['1e321a0f', '71535008']
+  slot=0000000000.. off=0 uint256  reads=['6e5bf8e7', '7927ebf8', '844b5c7c', 'd5025625', 'd7ccfb0b', 'e2cdbeae'] writes=['71535008', 'b50fafb7']
+  slot=0000000000.. off=0 uint256  reads=['d5025625', 'e0176de8'] writes=['1e321a0f', '71535008']
+  slot=0000000000.. off=0 uint256  reads=['d5025625'] writes=['1e321a0f', '71535008']
+  slot=0000000000.. off=0 uint256  reads=['8dbdbe6d', 'd5025625', 'fad3cc4b'] writes=['1e321a0f', '71535008']
+  slot=0000000000.. off=0 uint256  reads=['d5025625'] writes=['71535008']
+  slot=0000000000.. off=0 bool  reads=['1a3d0068', '451ee4a1'] writes=['1a3d0068']
+  slot=0000000000.. off=0 bool  reads=['1a3d0068', '451ee4a1'] writes=['1a3d0068']
+  slot=0000000000.. off=0 uint256  reads=['451ee4a1'] writes=['1a3d0068']
+  slot=0000000000.. off=0 uint256  reads=['1a3d0068', '451ee4a1'] writes=['1a3d0068']
+  slot=0000000000.. off=0 uint256  reads=['1a3d0068', '451ee4a1'] writes=['1a3d0068']
+  slot=0000000000.. off=0 mapping(address => bool[])  reads=['1c32af43', '3796c67e', '4458a14c', '6e979c6a', '8ad59c70'] writes=['4458a14c']
+  slot=0000000000.. off=0 mapping(address => uint256)  reads=['1c32af43', '3796c67e', '419d58d8', '4458a14c', '6e979c6a', '9c889ffd', '9cb9da41', 'be641077'] writes=[]
+  slot=0000000000.. off=0 mapping(address => bool[])  reads=['1c32af43', '4458a14c', '584b62a1', '9cb9da41', 'be641077'] writes=['4458a14c', '9cb9da41']
+  slot=0000000000.. off=0 uint256  reads=['1c32af43', '4b21aaae', '6e5bf8e7', '759076e5', '7927ebf8', '844b5c7c', '8dbdbe6d', '904b3ece', 'cea55f57', 'd7ccfb0b', 'e2cdbeae', 'e392a262', 'fad3cc4b', 'fc7b9c18'] writes=['71535008', '8dbdbe6d', 'fad3cc4b']
+  slot=0000000000.. off=0 uint256  reads=['1c32af43', '4b21aaae', '6e5bf8e7', '759076e5', '7927ebf8', '844b5c7c', '8dbdbe6d', '904b3ece', 'cea55f57', 'd7ccfb0b', 'e2cdbeae', 'e392a262', 'f5c2ab5b', 'fad3cc4b'] writes=['71535008', '8dbdbe6d', 'fad3cc4b']
+  slot=0000000000.. off=0 mapping(address => bool)  reads=['13e7c9d8', '1a3d0068'] writes=['d46b3e96']
+  slot=9016d09d72.. off=0 address  reads=['1e321a0f', '615dbebb', '715018a6', '71535008', '8da5cb5b', 'b50fafb7', 'd46b3e96', 'f2fde38b'] writes=['1459457a', '715018a6', 'f2fde38b']
+  slot=f0c57e1684.. off=0 uint64  reads=['1459457a'] writes=['1459457a']
+  slot=f0c57e1684.. off=8 bool  reads=['1459457a'] writes=[]
+
+## Embedded addresses
+  0x75627472616374696F6e206F766572666c6F7700  
+
+## 32-byte words
+  0x1fec6dc81f140574bf43f6b1e420ae1dd47928b9d57db8cbd7b8611063b85ae5  []
+  0x375b221f40939bfd8f49723a17cf7bc6d576ebf72efe2cc3e991826f5b3f390a  []
+  0xe4bf7227e205ab5dba70bf95214c1424302db256bdeac1c57bee04ce7e3134b8  []
+  0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0  []
+  0xc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d2  []
+  0x51c99f515c87b0d95ba97f616edd182e8f161c4932eac17c6fefe9dab58b77b1  []
+  0x536166654d6174683a206d756c7469706c69636174696f6e206f766572666c6f  ["ascii='SafeMath: multiplication overflo'"]
+  0xb923e581a0f83128e9e1d8297aa52b18d6744310476e0b54509c054cd7a93b2a  []
+  0x536166654d6174683a206164646974696f6e206f766572666c6f770000000000  ["ascii='SafeMath: addition overflow'"]
+  0x987d620f307ff6b94d58743cb7a7509f24071586a77759b77c2d4e29f75a2f9a  []
+  0x4669786564506f696e743a3a6672616374696f6e3a206f766572666c6f770000  ["ascii='FixedPoint::fraction: overflow'"]
+  0x46756c6c4d6174683a3a6d756c4469763a206f766572666c6f77000000000000  ["ascii='FullMath::mulDiv: overflow'"]
+  0x4669786564506f696e743a3a6672616374696f6e3a206469766973696f6e2062  ["ascii='FixedPoint::fraction: division b'"]
+  0xb4caaf29adda3eefee3ad552a8e85058589bf834c7466cae4ee58787f70589ed  []

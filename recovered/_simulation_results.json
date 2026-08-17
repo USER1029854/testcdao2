@@ -1,0 +1,158 @@
+{
+  "feeReceiver@0x543302(proxy)": [
+    {
+      "selector": "2f2ff15d",
+      "name": "grantRole(bytes32,address)",
+      "outcome": "REVERT AccessControlUnauthorizedAccount"
+    },
+    {
+      "selector": "36568abe",
+      "name": "renounceRole(bytes32,address)",
+      "outcome": "REVERT 0x6697b232"
+    },
+    {
+      "selector": "69d83ed1",
+      "name": "addReceiver(address)",
+      "outcome": "REVERT AccessControlUnauthorizedAccount"
+    },
+    {
+      "selector": "960bfe04",
+      "name": "setThreshold(uint256)",
+      "outcome": "REVERT AccessControlUnauthorizedAccount"
+    },
+    {
+      "selector": "af056847",
+      "name": "removeReceiver(uint256)",
+      "outcome": "REVERT AccessControlUnauthorizedAccount"
+    },
+    {
+      "selector": "c0c53b8b",
+      "name": "initialize(address,address,address)",
+      "outcome": "REVERT InvalidInitialization"
+    },
+    {
+      "selector": "c1c0e9c4",
+      "name": "exec()",
+      "outcome": "REVERT Unauthorized"
+    },
+    {
+      "selector": "d547741f",
+      "name": "revokeRole(bytes32,address)",
+      "outcome": "REVERT AccessControlUnauthorizedAccount"
+    }
+  ],
+  "reserveDepositor@0xd337641(proxy)": [
+    {
+      "selector": "1e9a6950",
+      "name": "redeem(address,uint256)",
+      "outcome": "REVERT 0x71498370"
+    },
+    {
+      "selector": "2bf6e0a5",
+      "name": "setContract(address,address)",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "715018a6",
+      "name": "renounceOwnership()",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "87b00ae9",
+      "name": "?",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "9cd396cd",
+      "name": "?",
+      "outcome": "REVERT 0x71498370"
+    },
+    {
+      "selector": "d46b3e96",
+      "name": "?",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "d7c41c79",
+      "name": "initialize(address,address,address,address,uint256,uint256)",
+      "outcome": "REVERT InvalidInitialization"
+    },
+    {
+      "selector": "ea0ddabe",
+      "name": "?",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "f2fde38b",
+      "name": "transferOwnership(address)",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "fad3cc4b",
+      "name": "deposit(uint256,uint256,uint256,address)",
+      "outcome": "REVERT 0x2e118f56"
+    }
+  ],
+  "liquidityDepositor@0x941d4d(proxy)": [
+    {
+      "selector": "1459457a",
+      "name": "initialize(address,address,address,address,address)",
+      "outcome": "REVERT InvalidInitialization"
+    },
+    {
+      "selector": "1a3d0068",
+      "name": "setAdjustment(bool,uint256,uint256,uint256)",
+      "outcome": "REVERT 0x5e6a1c3b"
+    },
+    {
+      "selector": "1e321a0f",
+      "name": "setBondTerms(uint8,uint256)",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "4458a14c",
+      "name": "redeem(address,uint256,bool)",
+      "outcome": "REVERT 0x263877fe"
+    },
+    {
+      "selector": "615dbebb",
+      "name": "setContract(address,address,address,address)",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "715018a6",
+      "name": "renounceOwnership()",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "71535008",
+      "name": "initializeBondTerms(uint256,uint256,uint256,uint256,uint256,uint256,uint256)",
+      "outcome": "REVERT(empty)"
+    },
+    {
+      "selector": "8dbdbe6d",
+      "name": "deposit(uint256,uint256,address)",
+      "outcome": "REVERT 0x5e23f093"
+    },
+    {
+      "selector": "b50fafb7",
+      "name": "?",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "d46b3e96",
+      "name": "?",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "f2fde38b",
+      "name": "transferOwnership(address)",
+      "outcome": "REVERT OwnableUnauthorizedAccount"
+    },
+    {
+      "selector": "fad3cc4b",
+      "name": "deposit(uint256,uint256,uint256,address)",
+      "outcome": "REVERT 0x5e23f093"
+    }
+  ]
+}
